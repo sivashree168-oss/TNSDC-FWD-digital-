@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Analyst Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1 class="logo">Data Analyst Portfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-text">
+      <h2>Hi, I'm <span>Siva Shree</span></h2>
+      <p>Aspiring Data Analyst | SQL | Python | Power BI | Excel</p>
+      <button onclick="window.location.href='resume.pdf'">Download Resume</button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a data enthusiast passionate about turning raw data into actionable insights. 
+      Skilled in statistical analysis, visualization, and database management. 
+      I enjoy solving business problems with data-driven approaches.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div class="skill-card">Python</div>
+      <div class="skill-card">SQL</div>
+      <div class="skill-card">Power BI</div>
+      <div class="skill-card">Excel</div>
+      <div class="skill-card">Tableau</div>
+      <div class="skill-card">Statistics</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="filter-container">
+      <button class="chip active" onclick="filterProjects('all')">All</button>
+      <button class="chip" onclick="filterProjects('python')">Python</button>
+      <button class="chip" onclick="filterProjects('sql')">SQL</button>
+      <button class="chip" onclick="filterProjects('excel')">Excel</button>
+    </div>
+    <div class="projects-container">
+      <div class="project-card" data-category="python">
+        <h3>Sales Data Analysis</h3>
+        <p>Analyzed sales data using Python pandas and visualized insights.</p>
+        <button onclick="openModal('Sales Data Analysis', 'Detailed analysis using Python...')">View Details</button>
+      </div>
+      <div class="project-card" data-category="sql">
+        <h3>HR Database Queries</h3>
+        <p>Designed complex SQL queries for HR analytics.</p>
+        <button onclick="openModal('HR Database Queries', 'SQL queries for employee records...')">View Details</button>
+      </div>
+      <div class="project-card" data-category="excel">
+        <h3>Dashboard in Excel</h3>
+        <p>Interactive Excel dashboard for KPI tracking.</p>
+        <button onclick="openModal('Dashboard in Excel', 'Built using pivot tables and charts...')">View Details</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Chart -->
+  <section id="chart">
+    <h2>Sample Data Visualization</h2>
+    <canvas id="myChart" width="400" height="200"></canvas>
+    <button onclick="downloadCSV()">Download Sample Data</button>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Siva Shree | Data Analyst Portfolio</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
